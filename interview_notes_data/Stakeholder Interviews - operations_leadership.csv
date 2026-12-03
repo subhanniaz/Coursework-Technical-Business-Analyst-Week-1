@@ -1,0 +1,10 @@
+note_id,stakeholder_name,stakeholder_role,quote_or_observation
+SN-003,Priya Nair,Operations Manager,Simple cases that could be resolved in minutes take days because they get stuck in the wrong queue.
+SN-008,Andrea Hunt,Operations Manager,"The audit trail is scattered across email, spreadsheets, and the legacy database, making compliance reviews a nightmare."
+SN-045,Amina Rahman,Head of Debt Recovery Operations,The contact strategy is reactive—we contact people only when collections escalates them.
+SN-051,Sylvia Turner,Operations Manager,"Leadership wants the financial case to include upside from better customer retention, but I do not think that is real."
+SN-084,Thomas Wright,Operations Manager,Representatives are afraid to try new things because they were burned by the last system update.
+SN-094,Thomas Wright,Operations Manager,I spend more time reading notes from other representatives than I spend actually calling customers.
+SN-103,Thomas Wright,Operations Manager,"If the portal works, it will work because it gives customers control, not because it is fancier."
+SN-117,Thomas Wright,Operations Manager,"If we do not invest in this, we will keep losing good representatives to frustration."
+SN-118,Amina Rahman,Head of Debt Recovery Operations,Cases get stuck in 'pending callback' status indefinitely because the callback date is never enforced.
