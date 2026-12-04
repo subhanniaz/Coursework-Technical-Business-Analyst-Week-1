@@ -9,6 +9,9 @@ Legacy Trust is trying to build a single, well-understood framework for debt rec
 https://docs.google.com/spreadsheets/d/15YSqu_LxP6fE2gPglCTUGxRmP6e6sZq2zqo3U_9FK8Y/edit?usp=sharing
 
 
+Also can be viewed in the Stakeholder_Table.pdf
+
+
 ## Task 3
 
 1. What parts of the current system require the most time by representatives?

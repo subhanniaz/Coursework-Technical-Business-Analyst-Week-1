@@ -1,6 +1,11 @@
+# Task 1 
+
+Can be found in the as_is_process_map png. 
 
 
 ## Task 2
+
+Pain points can be found in as_is_process_map png
 
 Customer: Chased by different people through different channels, sometimes about something already sorted. They can't see what they owe or what they were told, so they call back around three times, and they repeat their story at every transfer. (Reported by staff; no customers were interviewed.)
 
@@ -9,7 +14,14 @@ Representative: More time goes on checking than collecting: over a quarter of lo
 Team leader or manager: Managing blind. Reports were dropped because nobody trusts the data, there's no way to spot a stalled case, and escalations arrive with no consistent trigger.
 
 
+
+
 ## Task 3
+
+https://docs.google.com/spreadsheets/d/1Flm3zyA32ksJ8QpQwyjAHq3k7yZxvYbyA64dqZMUk-U/edit?usp=sharing
+
+
+Self-service candidate can also be viewed in candidates pdf
 
 Things to stay representative-led:
 
